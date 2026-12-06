@@ -1,0 +1,20 @@
+{
+  "name": "embercow-skills",
+  "interface": {
+    "displayName": "Embercow Skills"
+  },
+  "plugins": [
+    {
+      "name": "embercow",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/embersilk-labs/embercow-skills.git"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

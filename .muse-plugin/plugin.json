@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "name": "embercow",
+  "displayName": "Embercow",
+  "version": "0.1.0",
+  "description": "Shared multi-tenant wiki and knowledge graph skill for Embercow AI agents",
+  "compat": {
+    "source": "native",
+    "manifestDir": ".muse-plugin"
+  },
+  "capabilities": {
+    "skills": [
+      {
+        "id": "embercow",
+        "path": "skills/embercow/SKILL.md"
+      }
+    ],
+    "commands": [],
+    "hooks": [],
+    "mcpServers": [],
+    "reminders": []
+  }
+}
